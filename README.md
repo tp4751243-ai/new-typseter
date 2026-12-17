@@ -1,0 +1,2 @@
+# new-typseter
+shlomo compile
